@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cadastro</title>
+    <link rel="stylesheet" href="cadastro.css">
+</head>
+<body>
+    <div class="register-container">
+        <div class="logo-container">
+            <img src="logo-removebg-preview.png" alt="Logo" class="logo">
+        </div>
+        <h2>Criar Conta</h2>
+
+        <div id="error-message" class="error-message"></div>
+        <div id="success-message" class="success-message">
+            Conta criada com sucesso!
+        </div>
+
+        <form id="register-form">
+            <div class="input-group">
+                <label for="name">Nome Completo</label>
+                <input
+                    type="text"
+                    id="name"
+                    name="name"
+                    placeholder="Seu nome completo"
+                    required
+                >
+            </div>
+
+            <div class="input-group">
+                <label for="email">Email</label>
+                <input
+                    type="email"
+                    id="email"
+                    name="email"
+                    placeholder="seu@email.com"
+                    required
+                >
+            </div>
+
+            <div class="input-group">
+                <label for="password">Senha</label>
+                <input
+                    type="password"
+                    id="password"
+                    name="password"
+                    placeholder="••••••••"
+                    required
+                    minlength="6"
+                >
+            </div>
+
+            <div class="input-group">
+                <label for="confirm-password">Confirmar Senha</label>
+                <input
+                    type="password"
+                    id="confirm-password"
+                    name="confirm-password"
+                    placeholder="••••••••"
+                    required
+                    minlength="6"
+                >
+            </div>
+
+            <div class="checkbox-group">
+                <input type="checkbox" id="terms" name="terms" required>
+                <label for="terms">
+                    Aceito os <a href="#">termos de uso</a> e <a href="#">política de privacidade</a>
+                </label>
+            </div>
+
+            <button type="submit" class="register-button">Cadastrar</button>
+        </form>
+
+        <div class="divider">
+            <span>ou</span>
+        </div>
+
+        <div class="login-link">
+            Já tem uma conta? <a href="login.html">Entrar</a>
+        </div>
+    </div>
+
+    <script src="cadastro.js"></script>
+</body>
+</html>
